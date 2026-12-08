@@ -1,6 +1,6 @@
 {
   "schema": "two-bin-publication-manifest.v2",
-  "date": "2026-10-10",
+  "date": "2026-12-08",
   "files": {
     ".github/workflows/verify.yml": {
       "bytes": 1453,
@@ -15,8 +15,8 @@
       "sha256": "ced6f7eeb8b644b06399f11ab374c39437fabae2cd85eb102b8a5c0ae6d38808"
     },
     "README.md": {
-      "bytes": 4552,
-      "sha256": "cd1a14d48f6b41816476e48a09e7751f6c2a825485ff9212dcc2454ed23f2ad1"
+      "bytes": 4893,
+      "sha256": "d4fd9993c499d776f4c7979bf394687487d5b1e944220d04b18469029d295051"
     },
     "RIGHTS.md": {
       "bytes": 382,
@@ -121,6 +121,10 @@
     "formalization/STATUS.json": {
       "bytes": 1425,
       "sha256": "05615e84232fd5d1f910e7bbe8dded902f25d1df893f6a5351da1efc5754ce73"
+    },
+    "formalization/TwoBin.lean": {
+      "bytes": 268,
+      "sha256": "d6f10b44c8240e63f225d35ac0aa116c9ddbf715e243db10f1061cc39e87b6ed"
     },
     "formalization/TwoBin/AllMatched.lean": {
       "bytes": 4353,
@@ -246,10 +250,6 @@
       "bytes": 3926,
       "sha256": "41029b36687e44096abf27573c260b2f937e157509061c51804f52c830ef7018"
     },
-    "formalization/TwoBin.lean": {
-      "bytes": 268,
-      "sha256": "d6f10b44c8240e63f225d35ac0aa116c9ddbf715e243db10f1061cc39e87b6ed"
-    },
     "formalization/build_and_audit.py": {
       "bytes": 8610,
       "sha256": "def32201974a90b96dd1ba14ba36d6848be197b1e3bd30e5021b61b1ae7fa22e"
@@ -329,6 +329,14 @@
     "research/QUERY_LOG.json": {
       "bytes": 1297,
       "sha256": "cec27a118c28d2e9f88c58308b4763a6dff631875a8d7ccc86c5042a10a1e42a"
+    },
+    "research/biased-singletons/biased_singletons_1_2.md": {
+      "bytes": 5249,
+      "sha256": "87b1a367694547cd374652c047339188508ee06592524d4259049e37375d06b0"
+    },
+    "research/biased-singletons/verify_biased_singletons_1_2.py": {
+      "bytes": 3346,
+      "sha256": "ec346f371eb724adcbb0a41090f2c29b4e30ee5c9dca4b5955f5d0d5d86474e8"
     },
     "review/ALGEBRAIC_MILESTONE.md": {
       "bytes": 2712,

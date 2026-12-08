@@ -20,6 +20,10 @@ The paper establishes this classification for every fixed degree word and, separ
 
 This is human-directed, substantially AI-developed research. The manuscript identifies the contribution of ChatGPT research sessions and Codex. AI systems are not authors. No software or manuscript license has been selected; see [RIGHTS.md](RIGHTS.md).
 
+## Research notes
+
+[Biased singleton arrivals at capacities (1,2)](research/biased-singletons/biased_singletons_1_2.md) gives the exact change in the probability of filling both bins when singleton jobs prefer one bin. The note includes a direct proof and an exact arithmetic verifier. Its formalization and independent review are pending.
+
 ## Reproduce the exact computational evidence
 
 Python 3.10+ and its standard library suffice:
